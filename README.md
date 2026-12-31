@@ -109,7 +109,7 @@ Below, is a non exhaustive megalist of relevant datasets and databases that cove
 * [Movebank]( https://www.movebank.org/panel_embedded_movebank_webapp): Movebank is a free, online database of animal tracking data hosted by the Max Planck Institute for Ornithology. We help animal tracking researchers to manage, share, protect, analyze, and archive their data. The animal tracking data in Movebank belongs to researchers all over the world who choose whether and how to share their data with the public.
 * [Macaulay Library, Cornell Lab of Ornithology)](https://www.macaulaylibrary.org): The Macaulay Library is the world’s premier scientific archive of natural history audio, video, and photographs. Although the Macaulay Library’s history is rooted in birds, the collection includes amphibians, fishes, and mammals, and the collection preserves recordings of each species’ behavior and natural history.
 * [UK's Center for Ecology and Hydrology data](https://catalogue.ceh.ac.uk/eidc/documents): The Environmental Information Platform provides enhanced access to CEH's key data holdings via web-based tools, programming interfaces and a data catalogue
-
+* [KoreAves](https://koreaves.com): Free atlas of South Korean bird occurrence records from GBIF and EcoBank/NIBR, with a 10 km Survey Atlas grid (2,378,586 records, 532 taxa); blank cells mean no record in these sources, not absence, and counts are not abundance or range.
 
 ## Protected areas
 * [Global Platform of Indigenous and Community Lands](http://www.landmarkmap.org/data/): The Global Platform of Indigenous and Community Lands displays georeferenced information on collectively-held and used lands worldwide
